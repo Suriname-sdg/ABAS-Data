@@ -94,7 +94,7 @@ inputs:
 
 #  for the SDG button links on each ABAS indicator page
   - class: InputYamlMeta
-    path_pattern: custom-config/*-*.yml
+    path_pattern: custom-config/*.yml
     git: false
 
 #  for local yml metadata files
