@@ -46,10 +46,10 @@ inputs:
     path_pattern: data/*-*.csv
 
 #  for data in remote csv files
-  #- class: InputCsvDataRemote
-  #  indicator_id_map:
-  #    'https://raw.githubusercontent.com/Test-ABAS/sdg-data/refs/heads/develop/data/indicator_17-4-1.csv':
-  #      - ABAS1-1-1
+  - class: InputCsvDataRemote
+    indicator_id_map:
+      'https://raw.githubusercontent.com/Suriname-NRP/SDG-Data/refs/heads/develop/data/indicator_3-8-1.csv':
+        - ABAS2-1-1
 
 #  for data in local xml (SDMX) files 
   #- class: InputSdmxMl_Multiple
