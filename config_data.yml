@@ -89,7 +89,7 @@ inputs:
 
 #  the indicator configuration files for each indicator
   - class: InputYamlMeta
-    path_pattern: indicator-config/*-*.yml
+    path_pattern: indicator-config/*.yml
     git: false
 
 #  for the SDG button links on each ABAS indicator page
