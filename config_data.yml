@@ -48,7 +48,7 @@ inputs:
 #  for data in remote csv files
   - class: InputCsvDataRemote
     indicator_id_map:
-      'https://raw.githubusercontent.com/Suriname-NRP/SDG-Data/refs/heads/develop/data/indicator_3-8-1.csv':
+      'https://raw.githubusercontent.com/Suriname-sdg/SDG-Data/refs/heads/develop/data/indicator_3-8-1.csv':
         - ABAS2-1-1
 
 #  for data in local xml (SDMX) files 
@@ -118,7 +118,7 @@ inputs:
 #  for remote SDG word meta files
   - class: InputWordMetaRemote
     indicator_id_map:
-      'https://github.com/Suriname-NRP/SDG-Data/raw/refs/heads/develop/meta/3-8-1.docm': ABAS2-1-1
+      'https://github.com/Suriname-sdg/SDG-Data/raw/refs/heads/develop/meta/3-8-1.docm': ABAS2-1-1
      
 #  to override any SDG metadata with the ABAS metadata contained in the meta-overrides folder
   - class: InputYamlMeta
