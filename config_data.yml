@@ -54,6 +54,8 @@ inputs:
         - ABAS2-4-1
       'https://raw.githubusercontent.com/Suriname-sdg/SDG-Data/refs/heads/develop/data/indicator_4-1-2.csv':
         - ABAS2-8-2
+      'https://raw.githubusercontent.com/Suriname-sdg/SDG-Data/refs/heads/develop/data/indicator_5-5-1.csv':
+        - ABAS2-12-2
 
 #  for data in local xml (SDMX) files 
   #- class: InputSdmxMl_Multiple
