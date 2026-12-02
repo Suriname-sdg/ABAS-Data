@@ -136,6 +136,39 @@
       "title": "indicators.ABAS2-8-2-title"
     },
     {
+      "path": "ABAS2-12-2/data.csv",
+      "name": "ABAS2-12-2",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer"
+          },
+          {
+            "name": "Series",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Proportion of seats held by women in the Cabinet of the Republic of Suriname",
+                "Proportion of seats held by women in the National Assembly of Suriname",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "Value",
+            "type": "number"
+          }
+        ]
+      },
+      "title": "indicators.ABAS2-12-2-title"
+    },
+    {
       "path": "ABAS2-5-1/data.csv",
       "name": "ABAS2-5-1",
       "profile": "tabular-data-resource",
@@ -1520,28 +1553,6 @@
         ]
       },
       "title": "indicators.ABAS1-2-1-title"
-    },
-    {
-      "path": "ABAS2-12-2/data.csv",
-      "name": "ABAS2-12-2",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "number"
-          },
-          {
-            "name": "Value",
-            "type": "number"
-          }
-        ]
-      },
-      "title": "indicators.ABAS2-12-2-title"
     },
     {
       "path": "ABAS2-9-2/data.csv",
