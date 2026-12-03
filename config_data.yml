@@ -123,6 +123,8 @@ inputs:
   - class: InputWordMetaRemote
     indicator_id_map:
       'https://github.com/Suriname-sdg/SDG-Data/raw/refs/heads/develop/meta/3-8-1.docm': ABAS2-1-1
+    indicator_id_map:
+      'https://github.com/Suriname-sdg/SDG-Data/raw/refs/heads/develop/meta/2-1-2.docm': ABAS2-7-1
      
 #  to override any SDG metadata with the ABAS metadata contained in the meta-overrides folder
   - class: InputYamlMeta
